@@ -1,0 +1,57 @@
+]<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Bro 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎉 Happy Birthday Anna🥳🍫 🎂</h1>
+
+  <!-- 🎊 Birthday Message Section -->
+  <pre class="message">
+💫 Wishing you all the happiness and success in the world. You deserve the best! 💖
+
+Sometimes I might have behaved in a way that hurt you 😔, 
+but I always have deep gratitude towards you 🙏.
+
+You're the person I trust blindly 🤝 — the things you do for me 
+always turn out to be the best 🌟.
+
+The college you chose for me, the course you suggested (CSE 💻), 
+and even the mobile 📱 and laptop 💻 — 
+I always believed your choices would lead me in the right direction ❤️.
+
+I will always have gratitude and love for you, Anna 🤗💞🎂
+  </pre>
+
+  <div class="gallery">
+    <img src="bro1.jpg" alt="Bro 1">
+    <img src="bro2.jpg" alt="Bro 2">
+    <img src="bro4.jpg" alt="Bro 4">
+    <img src="bro5.jpg" alt="Bro 5">
+    <img src="bro6.jpg" alt="Bro 6">
+    <img src="bro7.jpg" alt="Bro 7">
+  </div>
+
+  <div class="footer">
+    <p>Made with ❤️ by your loving sibling</p>
+  </div>
+
+  <script>
+    // 🎊 Confetti Animation
+    for (let i = 0; i < 40; i++) {
+      const confetti = document.createElement("div");
+      confetti.classList.add("confetti");
+      confetti.style.left = Math.random() * 100 + "vw";
+      confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 70%)`;
+      confetti.style.animationDuration = 3 + Math.random() * 3 + "s";
+      confetti.style.width = confetti.style.height = Math.random() * 8 + 5 + "px";
+      document.body.appendChild(confetti);
+    }
+  </script>
+
+</body>
+</html>
